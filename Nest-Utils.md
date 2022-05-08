@@ -21,8 +21,8 @@ $ nest g res <nombre-del-recurso>
 
 Ejemplo:
 
-https://user-images.githubusercontent.com/51431102/167282939-7790485b-601b-4741-9ae7-e0befeaad039.mp4
 
 
 
+![Peek 2022-05-08 00-27](https://user-images.githubusercontent.com/51431102/167283191-0010b8ba-7486-45c1-8cd9-c2670fd0fb38.gif)
 
