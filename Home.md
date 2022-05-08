@@ -1,4 +1,4 @@
-** Welcome to the PTT_backend wiki! **
+**Welcome to the PTT_backend wiki!**
 
 # Summary
 
